@@ -1,0 +1,17 @@
+# --- Reference documents (kept locally, NOT distributed) -------------------
+# The FDA guidance PDFs and other regulator source documents live in
+# reference_docs/. They are official / copyrighted source material and are
+# intentionally excluded from version control. Cite them by title + URL in
+# the skill's reference notes instead of committing the files themselves.
+reference_docs/
+
+# --- macOS ------------------------------------------------------------------
+.DS_Store
+**/.DS_Store
+
+# --- Editors / OS -----------------------------------------------------------
+*.swp
+*~
+.idea/
+.vscode/
+Thumbs.db
